@@ -11,5 +11,5 @@ Contact: https://zakariafadli.com/contact/ · GitHub: https://github.com/zakaria
 - [Home](https://zakariafadli.com/): who Zakaria is, his role and background.
 - [CV](https://zakariafadli.com/cv/): experience at AdaCore, Netatmo and Legrand, education at ENSEEIHT and Georgia Tech.
 - [Apps](https://zakariafadli.com/apps/): apps and side projects Zakaria has built.
-- [Systems Atlas](https://computers.zakariafadli.com/): interactive explainers of low-level systems on AArch64, Cortex-M, RISC-V and x86: instruction sets, calling conventions, exceptions, interrupts, ELF, linking and stack unwinding.
+- [Systems Reference](https://computers.zakariafadli.com/): interactive explainers of low-level systems on AArch64, Cortex-M, RISC-V and x86: instruction sets, calling conventions, exceptions, interrupts, ELF, linking and stack unwinding.
 - [Contact](https://zakariafadli.com/contact/): how to get in touch.
