@@ -10,6 +10,5 @@ Contact : https://zakariafadli.com/fr/contact/ · GitHub : https://github.com/za
 
 - [Accueil](https://zakariafadli.com/fr/) : qui est Zakaria, son rôle et son parcours.
 - [CV](https://zakariafadli.com/fr/cv/) : expérience chez AdaCore, Netatmo et Legrand, formation à l'ENSEEIHT et à Georgia Tech.
-- [Ressources](https://zakariafadli.com/fr/learning/) : ressources choisies pour apprendre l'embarqué.
 - [Applications](https://zakariafadli.com/fr/apps/) : applications et projets personnels de Zakaria.
 - [Contact](https://zakariafadli.com/fr/contact/) : comment le contacter.

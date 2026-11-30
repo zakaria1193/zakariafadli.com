@@ -26,7 +26,7 @@ nothing live, so they have no new page). Every route that was live is ported, sa
 | --- | --- |
 | `/` (Home: intro banner + photo) | `/` |
 | `/cv` (CV: Experience + Education) | `/cv/` |
-| `/learning` (Embedded Learning Resources) | `/learning/` |
+| `/learning` (Embedded Learning Resources) | disabled for now: the pages live in `disabled/`, `/learning` redirects home. To bring it back, move them to `site/learning/` and `site/fr/learning/`, restore the nav links, sitemap entries and llms.txt lines |
 | _(new, not on the old site)_ | `/apps/` |
 | _(new, not on the old site)_ | `/contact/` |
 
@@ -43,7 +43,7 @@ https://upload.wikimedia.org/wikipedia/commons/7/73/Logo_Legrand_SA.svg.
 
 ## Languages
 
-Every English page (`/`, `/cv/`, `/learning/`, `/apps/`, `/contact/`) has a French
+Every English page (`/`, `/cv/`, `/apps/`, `/contact/`) has a French
 twin at the same path under `/fr/` (e.g. `/fr/cv/`). Each page carries
 `<html lang>` and `en`/`fr`/`x-default` hreflang alternates pointing at its own pair,
 and a nav language toggle that links to its twin and sets a `lang` cookie

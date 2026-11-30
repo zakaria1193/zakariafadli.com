@@ -60,7 +60,6 @@ RETRY_STATUSES = {403, 405, 501}
 OLD_PAGES = {
     "/": "index.html",
     "/cv": "cv/index.html",
-    "/learning": "learning/index.html",
 }
 
 
