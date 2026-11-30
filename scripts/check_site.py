@@ -377,6 +377,24 @@ def check_headers_file(problems):
             problems.append(f"_headers: rule host {host_line!r} targets the apex, not pages.dev")
 
 
+def check_no_http_self_links(pages, problems):
+    """Fail if any site file contains http://zakariafadli.com or http://www.zakariafadli.com."""
+    import re
+
+    pattern = re.compile(r"http://(?:www\.)?zakariafadli\.com", re.IGNORECASE)
+    extra_files = [
+        SITE / "sitemap.xml",
+        SITE / "robots.txt",
+        SITE / "llms.txt",
+        SITE / "fr" / "llms.txt",
+    ]
+    for path in [*pages, *(p for p in extra_files if p.exists())]:
+        text = path.read_text(encoding="utf-8")
+        match = pattern.search(text)
+        if match:
+            problems.append(f"{path.relative_to(SITE)}: contains http:// self-link {match.group(0)!r}")
+
+
 def check_external_links(url_pages):
     """url_pages: {url: {page_rel, ...}}. Returns a list of problem strings."""
     problems = []
@@ -492,6 +510,7 @@ def main():
     check_llms_txt(SITE / "llms.txt", problems)
     check_llms_txt(SITE / "fr" / "llms.txt", problems)
     check_headers_file(problems)
+    check_no_http_self_links(pages, problems)
 
     problems.extend(check_external_links(url_pages))
 
