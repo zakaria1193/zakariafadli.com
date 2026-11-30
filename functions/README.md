@@ -1,7 +1,7 @@
 # functions
 
 `_middleware.js` is a Cloudflare Pages Function that runs in front of every
-request. On the five English page paths (`/`, `/cv/`, `/learning/`, `/apps/`,
+request. On the four English page paths (`/`, `/cv/`, `/apps/`,
 `/contact/`, with or without a trailing slash), it redirects visitors to the
 matching `/fr/...` page when:
 

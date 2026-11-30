@@ -194,11 +194,11 @@ test("the query string is kept", () => {
   assert.equal(
     decideRedirect({
       method: "GET",
-      pathname: "/learning/",
+      pathname: "/apps/",
       search: "?x=1",
       acceptLanguage: "fr-FR",
     }),
-    "/fr/learning/?x=1"
+    "/fr/apps/?x=1"
   );
 });
 
@@ -247,7 +247,7 @@ for (const ua of ["OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "Bingbot
   });
 }
 
-for (const page of ["/", "/cv/", "/learning/", "/apps/", "/contact/"]) {
+for (const page of ["/", "/cv/", "/apps/", "/contact/"]) {
   test(`${page} with no cookie and no Accept-Language is not redirected`, () => {
     assert.equal(decideRedirect({ method: "GET", pathname: page }), null);
   });
