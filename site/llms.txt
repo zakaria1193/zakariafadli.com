@@ -11,4 +11,5 @@ Contact: https://zakariafadli.com/contact/ · GitHub: https://github.com/zakaria
 - [Home](https://zakariafadli.com/): who Zakaria is, his role and background.
 - [CV](https://zakariafadli.com/cv/): experience at AdaCore, Netatmo and Legrand, education at ENSEEIHT and Georgia Tech.
 - [Apps](https://zakariafadli.com/apps/): apps and side projects Zakaria has built.
+- [Exception Rosetta](https://computerrevision.zakariafadli.com/): interactive reference comparing how AArch64, RISC-V, x86 and Cortex-M handle exceptions and interrupts.
 - [Contact](https://zakariafadli.com/contact/): how to get in touch.
