@@ -1,7 +1,13 @@
 // Pure decision logic for the English -> French geo/cookie redirect.
 // Kept free of any Cloudflare types so it can run under plain `node --test`.
 
-const ENGLISH_PAGES = ["/", "/cv/", "/apps/", "/contact/"];
+const ENGLISH_PAGES = [
+  "/",
+  "/cv/",
+  "/apps/",
+  "/auto-newsletters/",
+  "/contact/",
+];
 
 // Returns the French twin path for an English page path (with or without a
 // trailing slash), or null if pathname is not one of the five English pages.

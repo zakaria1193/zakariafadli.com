@@ -247,7 +247,13 @@ for (const ua of ["OAI-SearchBot", "PerplexityBot", "Claude-SearchBot", "Bingbot
   });
 }
 
-for (const page of ["/", "/cv/", "/apps/", "/contact/"]) {
+for (const page of [
+  "/",
+  "/cv/",
+  "/apps/",
+  "/auto-newsletters/",
+  "/contact/",
+]) {
   test(`${page} with no cookie and no Accept-Language is not redirected`, () => {
     assert.equal(decideRedirect({ method: "GET", pathname: page }), null);
   });

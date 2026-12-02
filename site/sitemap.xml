@@ -20,6 +20,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakariafadli.com/apps/"/>
   </url>
   <url>
+    <loc>https://zakariafadli.com/auto-newsletters/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakariafadli.com/auto-newsletters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zakariafadli.com/fr/auto-newsletters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakariafadli.com/auto-newsletters/"/>
+  </url>
+  <url>
     <loc>https://zakariafadli.com/contact/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakariafadli.com/contact/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://zakariafadli.com/fr/contact/"/>
@@ -42,6 +48,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://zakariafadli.com/apps/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://zakariafadli.com/fr/apps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakariafadli.com/apps/"/>
+  </url>
+  <url>
+    <loc>https://zakariafadli.com/fr/auto-newsletters/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakariafadli.com/auto-newsletters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zakariafadli.com/fr/auto-newsletters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakariafadli.com/auto-newsletters/"/>
   </url>
   <url>
     <loc>https://zakariafadli.com/fr/contact/</loc>
