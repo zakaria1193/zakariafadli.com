@@ -165,3 +165,50 @@ once Search Console confirms it — expect to look again around late December 20
 early January 2027), Search Console shows almost no impressions for the name query and
 there are no AI-engine referrals in Cloudflare Web Analytics, stop further SEO work — a
 personal site does not need more.
+
+## Search Console & indexing check (`zakariafadli-com-0008`, 2026-12-02)
+
+### Search Console report (owner's report, last updated 2026-11-27)
+3 pages not indexed, 8 indexed:
+- **"Page with redirect"** (1 URL): `http://zakariafadli.com/` (last crawled 2026-11-18).
+  This is Cloudflare "Always Use HTTPS" sending a single `301` to
+  `https://zakariafadli.com/`. It is expected and not an error: `http://` is not in the
+  sitemap, and Google indexes the `https://` target instead.
+- **"Discovered – currently not indexed"** (2 URLs): `https://zakariafadli.com/cv/` and
+  `https://zakariafadli.com/contact/`. Both are in `site/sitemap.xml`; Google found them
+  but has not crawled them yet. This is not a redirect problem and is outside
+  `zakariafadli-com-0008`; re-check in a few weeks.
+
+**Expected redirects vs. real errors:** "Page with redirect" on `http://`, `www.`,
+non-trailing-slash, or old `zakaria1193.github.io` URLs is expected and harmless,
+whereas **"Redirect error"** (loops, chains, broken targets) or a sitemap URL
+redirecting would be a real bug. In Search Console, the owner can optionally click
+"Validate fix" on the "Page with redirect" row or leave it as-is (Google may continue
+listing the `http://` URL there, which is harmless).
+
+### Offline checks added (`make test`)
+- `functions/lib/sitemap-redirect.test.mjs` (`node --test`): parses every `<loc>` in
+  `site/sitemap.xml`, asserts each is `https://zakariafadli.com/.../` (ending in `/`),
+  and asserts both `decideHostRedirect` and `decideRedirect` return `null` for a
+  Googlebot User-Agent with `Accept-Language: fr` and a `lang=fr` cookie on both `GET`
+  and `HEAD`.
+- `scripts/check_site.py`: fails if any file under `site/` (`.html`, `sitemap.xml`,
+  `robots.txt`, `llms.txt`, `fr/llms.txt`) contains `http://zakariafadli.com` or
+  `http://www.zakariafadli.com`.
+
+### Live check (2026-12-02)
+Run against production with `curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -A 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)' -H 'Accept-Language: fr' <url>` for every URL in the live `https://zakariafadli.com/sitemap.xml`:
+- `https://zakariafadli.com/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/cv/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/apps/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/contact/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/fr/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/fr/cv/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/fr/apps/` → `200` (empty redirect URL)
+- `https://zakariafadli.com/fr/contact/` → `200` (empty redirect URL)
+- `curl -sI http://zakariafadli.com/` → `HTTP/1.1 301 Moved Permanently`, `Location: https://zakariafadli.com/` (single hop, no chain)
+- `curl -sI https://www.zakariafadli.com/` → `HTTP/2 301`, `location: https://zakariafadli.com/`
+
+Note: `/learning/` and `/fr/learning/` were intentionally disabled and removed from the
+live `sitemap.xml` in PR #5 (`0993001`), with `site/_redirects` returning `302` to `/`
+and `/fr/`. Every URL in the live sitemap answers `200` to Googlebot with no redirect.
