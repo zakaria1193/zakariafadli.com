@@ -10,7 +10,6 @@ Contact : https://zakariafadli.com/fr/contact/ · GitHub : https://github.com/za
 
 - [Accueil](https://zakariafadli.com/fr/) : qui est Zakaria, son rôle et son parcours.
 - [CV](https://zakariafadli.com/fr/cv/) : expérience chez AdaCore, Netatmo et Legrand, formation à l'ENSEEIHT et à Georgia Tech.
+- [Apprentissage](https://zakariafadli.com/fr/learning/) : référence interactive des systèmes bas niveau ([computers.zakariafadli.com](https://computers.zakariafadli.com/)) et journaux automatisés quotidiens pour GCC et binutils.
 - [Applications](https://zakariafadli.com/fr/apps/) : applications et projets personnels de Zakaria.
-- [Référence systèmes](https://computers.zakariafadli.com/) : explications interactives des systèmes bas niveau sur AArch64, Cortex-M, RISC-V et x86 : jeux d'instructions, conventions d'appel, exceptions, interruptions, ELF, édition de liens et dépilage de la pile.
-- [Auto-Newsletters](https://zakariafadli.com/fr/auto-newsletters/) : journaux et infolettres automatisés quotidiens pour GCC et binutils.
 - [Contact](https://zakariafadli.com/fr/contact/) : comment le contacter.
