@@ -26,7 +26,7 @@ nothing live, so they have no new page). Every route that was live is ported, sa
 | --- | --- |
 | `/` (Home: intro banner + photo) | `/` |
 | `/cv` (CV: Experience + Education) | `/cv/` |
-| `/learning` (Embedded Learning Resources) | disabled for now: the pages live in `disabled/`, `/learning` redirects home. To bring it back, move them to `site/learning/` and `site/fr/learning/`, restore the nav links, sitemap entries and llms.txt lines |
+| `/learning` (Embedded Learning Resources) | replaced: `/learning/` is now the Systems Atlas page (links to computers/gcc/binutils.zakariafadli.com), not a port of the old page |
 | _(new, not on the old site)_ | `/apps/` |
 | _(new, not on the old site)_ | `/contact/` |
 
