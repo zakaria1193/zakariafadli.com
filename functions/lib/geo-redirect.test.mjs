@@ -251,7 +251,7 @@ for (const page of [
   "/",
   "/cv/",
   "/apps/",
-  "/auto-newsletters/",
+  "/learning/",
   "/contact/",
 ]) {
   test(`${page} with no cookie and no Accept-Language is not redirected`, () => {

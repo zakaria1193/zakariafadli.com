@@ -5,7 +5,7 @@ const ENGLISH_PAGES = [
   "/",
   "/cv/",
   "/apps/",
-  "/auto-newsletters/",
+  "/learning/",
   "/contact/",
 ];
 
